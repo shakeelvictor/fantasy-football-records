@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "regularSeasonWeeks": 14,
-  "weeksPlayed": 10,
+  "weeksPlayed": 11,
   "unmodelled": [],
   "illegal": [],
   "weeklyWinners": [
@@ -44,96 +44,100 @@
     {
       "week": 10,
       "gm": "Hoss"
+    },
+    {
+      "week": 11,
+      "gm": "Laura"
     }
   ],
   "managers": [
     {
       "gm": "Laura",
-      "scored": 1437.45,
-      "optimal": 1534.37,
-      "left": 96.92,
-      "weeks": 10,
-      "efficiency": 0.9368340100497272
-    },
-    {
-      "gm": "Vip",
-      "scored": 1556.1,
-      "optimal": 1724.25,
-      "left": 168.15,
-      "weeks": 10,
-      "efficiency": 0.9024793388429752
+      "scored": 1605.97,
+      "optimal": 1708.22,
+      "left": 102.25,
+      "weeks": 11,
+      "efficiency": 0.9401423704206718
     },
     {
       "gm": "Shak",
-      "scored": 1492.82,
-      "optimal": 1659.25,
-      "left": 166.43,
-      "weeks": 10,
-      "efficiency": 0.8996956456230224
+      "scored": 1617.87,
+      "optimal": 1796.27,
+      "left": 178.4,
+      "weeks": 11,
+      "efficiency": 0.9006830821647079
     },
     {
-      "gm": "Ryaan",
-      "scored": 1299.28,
-      "optimal": 1454.22,
-      "left": 154.94,
-      "weeks": 10,
-      "efficiency": 0.8934549105362324
+      "gm": "Vip",
+      "scored": 1677.46,
+      "optimal": 1863.98,
+      "left": 186.52,
+      "weeks": 11,
+      "efficiency": 0.8999345486539554
     },
     {
       "gm": "Hoss",
-      "scored": 1514.93,
-      "optimal": 1706.42,
-      "left": 191.49,
-      "weeks": 10,
-      "efficiency": 0.8877826092052367
+      "scored": 1615.6,
+      "optimal": 1813.82,
+      "left": 198.22,
+      "weeks": 11,
+      "efficiency": 0.8907168296743888
+    },
+    {
+      "gm": "Ryaan",
+      "scored": 1441.74,
+      "optimal": 1620.65,
+      "left": 178.91,
+      "weeks": 11,
+      "efficiency": 0.8896060222750131
     },
     {
       "gm": "Dante",
-      "scored": 1532.72,
-      "optimal": 1730.82,
-      "left": 198.1,
-      "weeks": 10,
-      "efficiency": 0.8855455795518886
-    },
-    {
-      "gm": "Imran",
-      "scored": 1204.13,
-      "optimal": 1360.2,
-      "left": 156.07,
-      "weeks": 10,
-      "efficiency": 0.8852595206587267
+      "scored": 1689.29,
+      "optimal": 1913.66,
+      "left": 224.37,
+      "weeks": 11,
+      "efficiency": 0.8827534671780776
     },
     {
       "gm": "Asher",
-      "scored": 1575.99,
-      "optimal": 1796.44,
-      "left": 220.45,
-      "weeks": 10,
-      "efficiency": 0.8772850749259649
+      "scored": 1714.91,
+      "optimal": 1943.49,
+      "left": 228.58,
+      "weeks": 11,
+      "efficiency": 0.8823868401689746
+    },
+    {
+      "gm": "Imran",
+      "scored": 1303.95,
+      "optimal": 1479.51,
+      "left": 175.56,
+      "weeks": 11,
+      "efficiency": 0.8813390919966746
     },
     {
       "gm": "Andres",
-      "scored": 1459.63,
-      "optimal": 1673.28,
-      "left": 213.65,
-      "weeks": 10,
-      "efficiency": 0.8723166475425512
+      "scored": 1596.13,
+      "optimal": 1823.42,
+      "left": 227.29,
+      "weeks": 11,
+      "efficiency": 0.8753496177512586
     },
     {
       "gm": "Samson",
-      "scored": 1280.78,
-      "optimal": 1507.9,
-      "left": 227.12,
-      "weeks": 10,
-      "efficiency": 0.8493799323562574
+      "scored": 1391.07,
+      "optimal": 1643.1,
+      "left": 252.03,
+      "weeks": 11,
+      "efficiency": 0.8466131093664417
     },
     {
       "gm": "Anand",
-      "scored": 1432.97,
-      "optimal": 1761.78,
-      "left": 328.81,
-      "weeks": 10,
-      "efficiency": 0.8133648923248077
+      "scored": 1599.21,
+      "optimal": 1933.92,
+      "left": 334.71,
+      "weeks": 11,
+      "efficiency": 0.8269266567386447
     }
   ],
   "playoffManagers": [],
@@ -397,6 +401,11 @@
       "amount": 23.99
     },
     {
+      "gm": "Shak",
+      "player": "Justice Hill",
+      "amount": 20
+    },
+    {
       "gm": "Anand",
       "player": "Jordan Love",
       "amount": 18.5
@@ -439,11 +448,6 @@
     {
       "gm": "Shak",
       "player": "Caleb Douglas",
-      "amount": 10
-    },
-    {
-      "gm": "Anand",
-      "player": "17030",
       "amount": 10
     }
   ]

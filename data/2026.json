@@ -1040,6 +1040,110 @@
           }
         }
       ]
+    },
+    {
+      "week": 11,
+      "scores": [
+        {
+          "gm": "Anand",
+          "score": 166.24,
+          "starters": 12,
+          "topPlayer": {
+            "id": "16162",
+            "score": 29.07
+          }
+        },
+        {
+          "gm": "Andres",
+          "score": 136.5,
+          "starters": 12,
+          "topPlayer": {
+            "id": "17477",
+            "score": 37.6
+          }
+        },
+        {
+          "gm": "Asher",
+          "score": 138.92,
+          "starters": 12,
+          "topPlayer": {
+            "id": "15256",
+            "score": 24.83
+          }
+        },
+        {
+          "gm": "Dante",
+          "score": 156.57,
+          "starters": 12,
+          "topPlayer": {
+            "id": "13116",
+            "score": 31.96
+          }
+        },
+        {
+          "gm": "Hoss",
+          "score": 100.67,
+          "starters": 12,
+          "topPlayer": {
+            "id": "14777",
+            "score": 24.87
+          }
+        },
+        {
+          "gm": "Imran",
+          "score": 99.82,
+          "starters": 12,
+          "topPlayer": {
+            "id": "16598",
+            "score": 19.77
+          }
+        },
+        {
+          "gm": "Laura",
+          "score": 168.52,
+          "starters": 12,
+          "topPlayer": {
+            "id": "15261",
+            "score": 31
+          }
+        },
+        {
+          "gm": "Ryaan",
+          "score": 142.46,
+          "starters": 12,
+          "topPlayer": {
+            "id": "12620",
+            "score": 47.2
+          }
+        },
+        {
+          "gm": "Samson",
+          "score": 110.29,
+          "starters": 12,
+          "topPlayer": {
+            "id": "17042",
+            "score": 28.03
+          }
+        },
+        {
+          "gm": "Shak",
+          "score": 125.05,
+          "starters": 12,
+          "topPlayer": {
+            "id": "15715",
+            "score": 19.17
+          }
+        },
+        {
+          "gm": "Vip",
+          "score": 121.36,
+          "starters": 12,
+          "topPlayer": {
+            "id": "16581",
+            "score": 18.89
+          }
+        }
+      ]
     }
   ]
 }
