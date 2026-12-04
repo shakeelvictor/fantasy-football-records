@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "regularSeasonWeeks": 14,
-  "weeksPlayed": 11,
+  "weeksPlayed": 12,
   "unmodelled": [],
   "illegal": [],
   "weeklyWinners": [
@@ -48,96 +48,100 @@
     {
       "week": 11,
       "gm": "Laura"
+    },
+    {
+      "week": 12,
+      "gm": "Asher"
     }
   ],
   "managers": [
     {
       "gm": "Laura",
-      "scored": 1605.97,
-      "optimal": 1708.22,
-      "left": 102.25,
-      "weeks": 11,
-      "efficiency": 0.9401423704206718
-    },
-    {
-      "gm": "Shak",
-      "scored": 1617.87,
-      "optimal": 1796.27,
-      "left": 178.4,
-      "weeks": 11,
-      "efficiency": 0.9006830821647079
-    },
-    {
-      "gm": "Vip",
-      "scored": 1677.46,
-      "optimal": 1863.98,
-      "left": 186.52,
-      "weeks": 11,
-      "efficiency": 0.8999345486539554
+      "scored": 1775.8,
+      "optimal": 1898.68,
+      "left": 122.88,
+      "weeks": 12,
+      "efficiency": 0.9352813533612825
     },
     {
       "gm": "Hoss",
-      "scored": 1615.6,
-      "optimal": 1813.82,
+      "scored": 1772.85,
+      "optimal": 1971.07,
       "left": 198.22,
-      "weeks": 11,
-      "efficiency": 0.8907168296743888
+      "weeks": 12,
+      "efficiency": 0.8994353320785157
     },
     {
       "gm": "Ryaan",
-      "scored": 1441.74,
-      "optimal": 1620.65,
-      "left": 178.91,
-      "weeks": 11,
-      "efficiency": 0.8896060222750131
+      "scored": 1591.53,
+      "optimal": 1775.28,
+      "left": 183.75,
+      "weeks": 12,
+      "efficiency": 0.8964952007570637
     },
     {
-      "gm": "Dante",
-      "scored": 1689.29,
-      "optimal": 1913.66,
-      "left": 224.37,
-      "weeks": 11,
-      "efficiency": 0.8827534671780776
+      "gm": "Shak",
+      "scored": 1760.07,
+      "optimal": 1965.47,
+      "left": 205.4,
+      "weeks": 12,
+      "efficiency": 0.8954957338448309
+    },
+    {
+      "gm": "Vip",
+      "scored": 1851.02,
+      "optimal": 2072.85,
+      "left": 221.83,
+      "weeks": 12,
+      "efficiency": 0.8929830909134765
     },
     {
       "gm": "Asher",
-      "scored": 1714.91,
-      "optimal": 1943.49,
-      "left": 228.58,
-      "weeks": 11,
-      "efficiency": 0.8823868401689746
+      "scored": 1894.31,
+      "optimal": 2128.39,
+      "left": 234.08,
+      "weeks": 12,
+      "efficiency": 0.8900201560804178
     },
     {
-      "gm": "Imran",
-      "scored": 1303.95,
-      "optimal": 1479.51,
-      "left": 175.56,
-      "weeks": 11,
-      "efficiency": 0.8813390919966746
+      "gm": "Dante",
+      "scored": 1831.14,
+      "optimal": 2070.71,
+      "left": 239.57,
+      "weeks": 12,
+      "efficiency": 0.8843053831777505
     },
     {
       "gm": "Andres",
-      "scored": 1596.13,
-      "optimal": 1823.42,
-      "left": 227.29,
-      "weeks": 11,
-      "efficiency": 0.8753496177512586
+      "scored": 1748.43,
+      "optimal": 2001.82,
+      "left": 253.39,
+      "weeks": 12,
+      "efficiency": 0.8734201876292573
+    },
+    {
+      "gm": "Imran",
+      "scored": 1420.2,
+      "optimal": 1628.14,
+      "left": 207.94,
+      "weeks": 12,
+      "efficiency": 0.8722837102460478
     },
     {
       "gm": "Samson",
-      "scored": 1391.07,
-      "optimal": 1643.1,
-      "left": 252.03,
-      "weeks": 11,
-      "efficiency": 0.8466131093664417
+      "scored": 1512.93,
+      "optimal": 1779.57,
+      "left": 266.64,
+      "weeks": 12,
+      "efficiency": 0.8501660513494835
     },
     {
       "gm": "Anand",
-      "scored": 1599.21,
-      "optimal": 1933.92,
-      "left": 334.71,
-      "weeks": 11,
-      "efficiency": 0.8269266567386447
+      "scored": 1756.42,
+      "optimal": 2113.56,
+      "left": 357.14,
+      "weeks": 12,
+      "efficiency": 0.8310244327106872
     }
   ],
   "playoffManagers": [],
@@ -228,7 +232,7 @@
       "left": 37.13
     }
   ],
-  "perfect": 4,
+  "perfect": 5,
   "bestWeeks": [
     {
       "gm": "Asher",
@@ -249,6 +253,13 @@
       "week": 10,
       "scored": 159.38,
       "optimal": 159.38,
+      "efficiency": 1
+    },
+    {
+      "gm": "Hoss",
+      "week": 12,
+      "scored": 157.25,
+      "optimal": 157.25,
       "efficiency": 1
     },
     {
@@ -306,13 +317,6 @@
       "scored": 171.17,
       "optimal": 175.77,
       "efficiency": 0.9738294361950275
-    },
-    {
-      "gm": "Asher",
-      "week": 2,
-      "scored": 199.37,
-      "optimal": 204.91,
-      "efficiency": 0.9729637401786151
     }
   ],
   "worstSits": [
@@ -411,6 +415,11 @@
       "amount": 18.5
     },
     {
+      "gm": "Dante",
+      "player": "Jalen Coker",
+      "amount": 15.01
+    },
+    {
       "gm": "Hoss",
       "player": "Kendre Miller",
       "amount": 12
@@ -431,6 +440,11 @@
       "amount": 10.01
     },
     {
+      "gm": "Dante",
+      "player": "15797",
+      "amount": 10.01
+    },
+    {
       "gm": "Shak",
       "player": "Devaughn Vele",
       "amount": 10
@@ -438,16 +452,6 @@
     {
       "gm": "Vip",
       "player": "Deshaun Watson",
-      "amount": 10
-    },
-    {
-      "gm": "Asher",
-      "player": "Hunter Henry",
-      "amount": 10
-    },
-    {
-      "gm": "Shak",
-      "player": "Caleb Douglas",
       "amount": 10
     }
   ]
