@@ -50,6 +50,7 @@ const WEEKLY_LOG = [
   { year: 2026, week: 10, winner: 'Hoss', big: [] },
   { year: 2026, week: 11, winner: 'Laura', big: [] },
   { year: 2026, week: 12, winner: 'Asher', big: [] },
+  { year: 2026, week: 13, winner: 'Hoss', big: [{ gm: 'Hoss', points: 206.64 }] },
 ];
 // <<< END GENERATED
 
