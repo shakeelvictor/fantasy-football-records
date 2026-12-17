@@ -13,7 +13,7 @@
 const LINEUPS = {
   span: '2015–2026',
   seasons: 12,
-  weeks: 1636,
+  weeks: 1647,
   perfect: 61,
 
   // `isNew` marks a manager still in his first league season: ranked on every
@@ -22,18 +22,18 @@ const LINEUPS = {
 
   // Regular season.
   careers: [
-    { gm: 'Laura', scored: 3914.89, optimal: 4284.07, left: 369.18, efficiency: 0.9138, weeks: 27, seasons: 2 },
-    { gm: 'Ryaan', scored: 3574.28, optimal: 4069.01, left: 494.73, efficiency: 0.8784, weeks: 27, seasons: 2 },
-    { gm: 'Samson', scored: 24487.54, optimal: 27937.00, left: 3449.46, efficiency: 0.8765, weeks: 161, seasons: 12 },
+    { gm: 'Laura', scored: 4109.23, optimal: 4492.09, left: 382.86, efficiency: 0.9148, weeks: 28, seasons: 2 },
+    { gm: 'Ryaan', scored: 3711.29, optimal: 4215.85, left: 504.56, efficiency: 0.8803, weeks: 28, seasons: 2 },
     { gm: 'Raj', scored: 18589.47, optimal: 21212.42, left: 2622.95, efficiency: 0.8763, weeks: 134, seasons: 10 },
-    { gm: 'Imran', scored: 22381.22, optimal: 25556.78, left: 3175.56, efficiency: 0.8757, weeks: 161, seasons: 12 },
-    { gm: 'Hoss', scored: 22827.12, optimal: 26160.01, left: 3332.89, efficiency: 0.8726, weeks: 161, seasons: 12 },
-    { gm: 'Andres', scored: 21977.00, optimal: 25443.83, left: 3466.83, efficiency: 0.8637, weeks: 160, seasons: 12 },
-    { gm: 'Shak', scored: 23315.05, optimal: 27065.92, left: 3750.87, efficiency: 0.8614, weeks: 161, seasons: 12 },
-    { gm: 'Asher', scored: 23748.39, optimal: 27599.97, left: 3851.58, efficiency: 0.8604, weeks: 161, seasons: 12 },
-    { gm: 'Dante', scored: 23015.24, optimal: 26768.61, left: 3753.37, efficiency: 0.8598, weeks: 161, seasons: 12 },
-    { gm: 'Anand', scored: 22880.52, optimal: 26961.38, left: 4080.86, efficiency: 0.8486, weeks: 161, seasons: 12 },
-    { gm: 'Vip', scored: 22035.07, optimal: 26058.77, left: 4023.70, efficiency: 0.8456, weeks: 161, seasons: 12 },
+    { gm: 'Samson', scored: 24584.21, optimal: 28057.90, left: 3473.69, efficiency: 0.8762, weeks: 162, seasons: 12 },
+    { gm: 'Imran', scored: 22496.24, optimal: 25695.42, left: 3199.18, efficiency: 0.8755, weeks: 162, seasons: 12 },
+    { gm: 'Hoss', scored: 23011.47, optimal: 26345.86, left: 3334.39, efficiency: 0.8734, weeks: 162, seasons: 12 },
+    { gm: 'Andres', scored: 22088.37, optimal: 25575.33, left: 3486.96, efficiency: 0.8637, weeks: 161, seasons: 12 },
+    { gm: 'Shak', scored: 23472.15, optimal: 27224.42, left: 3752.27, efficiency: 0.8622, weeks: 162, seasons: 12 },
+    { gm: 'Asher', scored: 23912.40, optimal: 27777.21, left: 3864.81, efficiency: 0.8609, weeks: 162, seasons: 12 },
+    { gm: 'Dante', scored: 23138.29, optimal: 26911.79, left: 3773.50, efficiency: 0.8598, weeks: 162, seasons: 12 },
+    { gm: 'Anand', scored: 23038.24, optimal: 27124.77, left: 4086.53, efficiency: 0.8493, weeks: 162, seasons: 12 },
+    { gm: 'Vip', scored: 22172.23, optimal: 26225.73, left: 4053.50, efficiency: 0.8454, weeks: 162, seasons: 12 },
   ],
 
   // Playoffs, counting only the weeks a manager was still alive to play.
@@ -53,7 +53,7 @@ const LINEUPS = {
 
   records: {
     bestSeason: { gm: 'Samson', year: 2025, efficiency: 0.9527, weeks: 14 },
-    bestCareer: { gm: 'Laura', efficiency: 0.9138, weeks: 27, seasons: 2 },
+    bestCareer: { gm: 'Laura', efficiency: 0.9148, weeks: 28, seasons: 2 },
     bestPlayoff: { gm: 'Hoss', efficiency: 0.8997, weeks: 10, seasons: 6 },
     worstWeek: { gm: 'Raj', year: 2017, week: 7, scored: 67.92, optimal: 189.62, left: 121.70 },
     worstSit: { gm: 'Imran', year: 2018, week: 4, player: 'Mitchell Trubisky', score: 63.23 },
